@@ -1,0 +1,41 @@
+{
+  "business_name": "Bloom Aesthetics Clinic",
+  "hours": {
+    "monday_to_saturday": "9:00 AM - 7:00 PM",
+    "sunday": "Closed"
+  },
+  "services": [
+    {
+      "name": "Botox",
+      "price": "from £200",
+      "description": "Anti-wrinkle injections to relax muscles and smooth lines. Typical areas include forehead, crow's feet, and frown lines."
+    },
+    {
+      "name": "Fillers",
+      "price": "from £250",
+      "description": "Dermal fillers using hyaluronic acid to restore volume, contour the face, and enhance features (e.g., lips, cheeks)."
+    },
+    {
+      "name": "Consultations",
+      "price": "Free",
+      "description": "A comprehensive assessment with our clinical specialist to discuss your aesthetic goals and design a customized treatment plan."
+    }
+  ],
+  "booking_policy": {
+    "channels": [
+      "WhatsApp",
+      "Website"
+    ],
+    "cancellation_window": "24 hours notice required for cancellations or rescheduling"
+  },
+  "escalation_policy": {
+    "triggers": [
+      "Customer complaint or dissatisfaction regarding treatments, side effects, or clinic service.",
+      "Medical questions or advice requests requiring clinical expertise (e.g., contraindications, safety during pregnancy, side effects like swelling, bruising).",
+      "Pricing negotiations, discount requests, or bargaining (e.g., asking for lower rates or packages not defined in the SOP).",
+      "Out-of-scope questions that are not related to services, pricing, hours, or booking policies.",
+      "Explicit requests to talk to a human agent, receptionist, or manager.",
+      "More than 2 questions that cannot be answered using the clinic's SOP."
+    ]
+  }
+}
